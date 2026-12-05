@@ -1,3 +1,7 @@
+# T030 Playground touch follow-up REVIEW — 2026-12-05
+
+Local delivery is in Minesweeper `51e6a72` and Playground `8efebc6`. On the iPhone 15 Pro, verify double taps at normal scale and after pinching, blocked board text selection, and regular flag and reveal controls in Safari and the installed Playground PWA. Publication and coordinator acceptance are pending. See reports/T030.md.
+
 # T039 shell rollback REVIEW — 2026-11-07
 
 Coordinator rejected shell `4112835` on both phones. Rolled back in mygame `2a9070a`, exact pre-shell tree restored; deployment `42386826834` succeeded with public build `f016fa5c08a6` (16:32 CET). 13 Node tests, nested build and local/public direct navigation, full-width cards, save/reload/return checks pass. Solitaire runtime and both diagnostics unchanged. Native edge Back unresolved; exact worsening symptoms requested, no further workaround or acceptance. See reports/T039.md.

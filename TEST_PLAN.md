@@ -95,7 +95,7 @@ Report actual deals/steps and branch categories exercised. Golden fixtures and e
 | Landscape | 568×320 and 844×390; all columns plus reachable scroll/toolbar/dialog controls |
 | Desktop Chromium/Firefox/WebKit | 1280×720 and 1920×1080; mouse/keyboard, constrained height, resize and reduced motion |
 | Physical Android | One midrange phone, Chrome current major; repeat critical flows on previous major using a retained device/browser setup when available |
-| Physical iPhone | Safari current and previous major OS/browser releases; notch/home indicator, toolbar expansion, pinch, selected-card drag, background/foreground and standalone mode |
+| Physical iPhone (primary device: iPhone 15 Pro) | Safari current and previous major OS/browser releases; notch/home indicator, toolbar expansion, double-tap and pinch zoom checks, selected-card drag, background/foreground and installed Playground PWA |
 
 Record exact OS/browser/device versions when executing. Desktop Edge receives a smoke test on the release build; desktop Safari receives a real-browser smoke test in addition to Playwright WebKit. If a supported version/device is unavailable, report that gap and keep its release gate open rather than widening the claimed support from emulation alone.
 

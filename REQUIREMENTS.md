@@ -46,6 +46,8 @@ The required release includes offline play and installation support after a succ
 
 ## 4. Mobile layout and presentation
 
+The primary device is iPhone 15 Pro. Verify the game in iOS Safari and in the installed Playground PWA.
+
 | ID | Requirement and measurable target |
 | --- | --- |
 | U01 | Seven tableau columns always fit across the available width at 320, 360, 390 and 430 CSS px, without horizontal scrolling, clipping or overlap between columns. Derive card dimensions from the measured board, not a device name. Portrait is the primary layout. |
